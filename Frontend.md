@@ -5,12 +5,12 @@
 * Home
 * Register
 * Settings
-* CreateTask
-* Container
 * Today
-* TaskCard
-* OldTask
 * TodayHistory
+* OldTask
+* Container
+* TaskCard
+* CreateTask
 * EditingTask
 * ConfirmationModal
 
@@ -41,6 +41,20 @@ Main component for `/` route. This component is responsible for registering user
   * `authCall()`: Register user or logged him in by using his password and email. As response user get generated token and will be redirected to `/home` route.
 * **3rd party components**
   * **Bootstrap** - Card, Button, FloatingLabel, Form
+
+## Settings
+
+In this component can user change his name, password or language.
+
+* **Child components**: 
+  * none
+* **Functions**:
+  * `handleChangeName()`: Changing/Setting user's name
+  * `handleNewPassword()`: Changing user's password
+  * `handleLanguage()`: Changing user's prefered language
+* **3rd party components**
+  * **Bootstrap** - Button, Stack, Modal, Form, ButtonGroup
+  * **mdi** - mdiContentSaveOutline, mdiCog
 
 ## Today
 
@@ -142,22 +156,11 @@ This component is responsible for deleting a task. User have to confirm this act
   * **Bootstrap** - Button, Modal
   * **mdi** - mdiTrashCanOutline
 
-## Settings
 
-In this component can user change his name, password or language.
-
-* **Child components**: 
-  * none
-* **Functions**:
-  * `handleChangeName()`: Changing/Setting user's name
-  * `handleNewPassword()`: Changing user's password
-  * `handleLanguage()`: Changing user's prefered language
-* **3rd party components**
-  * **Bootstrap** - Button, Stack, Modal, Form, ButtonGroup
-  * **mdi** - mdiContentSaveOutline, mdiCog
 
 # Non-visual components
+* Translation
 * Task
 * User
-* Translation
+
 
