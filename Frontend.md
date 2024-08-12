@@ -163,4 +163,8 @@ This component is responsible for deleting a task. User have to confirm this act
 * Task
 * User
 
+## Translation
+* This component creates Context for Language settings and is imported into all visual components.
 
+## Task & User
+* This components helps to make code clean and separates api calls into separated file. They are imported into components, where an api call is used.
